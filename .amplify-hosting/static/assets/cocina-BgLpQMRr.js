@@ -1,0 +1,1 @@
+import{f as e}from"./session-CfWyeIe3.js";import{t}from"./StationBoard-DRAQCENl.js";var n=e();function r(){return(0,n.jsx)(t,{station:`COCINA`,title:`Cocina`})}var i=r;export{i as component};
